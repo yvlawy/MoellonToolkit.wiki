@@ -8,4 +8,4 @@ Welcome to the MoellonToolkit wiki!
 
 [4.Quick Getting Started](https://github.com/yvlawy/MoellonToolkit/wiki/quick-getting-started)
 
-5.Dialog box Text translation
+[5.Dialog box Text translation](https://github.com/yvlawy/MoellonToolkit/wiki/Dialog-box-Text-translation)
