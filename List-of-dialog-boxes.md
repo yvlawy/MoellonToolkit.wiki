@@ -10,20 +10,20 @@
 
 	commonDlg.ShowInformation("Yes, you like dogs.");
 
-![The Information dialog box](Docs/Dialogs/dlgInformation.jpg)
+![The Information dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgInformation.jpg)
 
 ## The Warning message box
 
 	commonDlg.ShowWarning("Be carefull!");
 
-![The Warning dialog box](Docs/Dialogs/dlgWarning.jpg)
+![The Warning dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgWarning.jpg)
 
 
 ## The Question message box
 
 	commonDlg.ShowQuestion("Do you like dogs?");
 
-![The Question dialog box](Docs/Dialogs/dlgQuestion.jpg)
+![The Question dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgQuestion.jpg)
 
 
 ## The Extra Large Width Information message box
@@ -32,7 +32,7 @@
 	commonDlg.ShowInformation(WHSize.WXL, msg);
 
 
-![The Extra Large Width Information dialog box](Docs/Dialogs/dlgInformationWidthXL.jpg)
+![The Extra Large Width Information dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgInformationWidthXL.jpg)
 
 
 ## The Input text message box
@@ -42,7 +42,7 @@
     if (res != CommonDlgResult.Ok)
     {...}
 
-![The Input text dialog box](Docs/Dialogs/dlgInputText.jpg)
+![The Input text dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgInputText.jpg)
 
 
 ## The large width Input text message box
@@ -52,7 +52,7 @@
     if (res != CommonDlgResult.Ok)
 	{ ... }
 
-![The large width Input text dialog box](Docs/Dialogs/dlgInputTextWidthLarge.jpg)
+![The large width Input text dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgInputTextWidthLarge.jpg)
 
 
 ## The combo choice dialog box
@@ -79,7 +79,7 @@
     if (res == CommonDlgResult.Ok)
 	{...}
 
-![The combo choice dialog box](Docs/Dialogs/dlgComboChoice.jpg)
+![The combo choice dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgComboChoice.jpg)
 
 ## The list choice dialog box
 
@@ -104,7 +104,7 @@
 	if (res == CommonDlgResult.Ok)
 	{...}
 
-![The list choice dialog box](Docs/Dialogs/dlgListChoice.jpg)
+![The list choice dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgListChoice.jpg)
 
 
 ## The select file  dialog box
@@ -114,7 +114,7 @@
     if (res == CommonDlgResult.Ok)
 	{ ... }
 
-![The select file  dialog box](Docs/Dialogs/dlgSelectFile.jpg)
+![The select file  dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgSelectFile.jpg)
 
 
 ## The save file  dialog box 
@@ -124,7 +124,7 @@
     if (res == CommonDlgResult.Ok)
 	{ ...}
 
-![The save file  dialog box](Docs/Dialogs/dlgSaveFile.jpg)
+![The save file  dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgSaveFile.jpg)
 
 
 The images of these dialog boxes are the folder: Docs\Dialogs.
