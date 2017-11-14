@@ -6,6 +6,6 @@ Welcome to the MoellonToolkit wiki!
 
 3.MVVM Framework
 
-[4.Quick edit Started](https://github.com/yvlawy/MoellonToolkit/wiki/quick-edit-started)
+[4.Quick Getting Started](https://github.com/yvlawy/MoellonToolkit/wiki/quick-getting-started)
 
 5.Text translation
