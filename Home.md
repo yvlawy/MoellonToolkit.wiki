@@ -1,4 +1,4 @@
-Welcome to the MoellonToolkit wiki!
+**Welcome to the MoellonToolkit wiki!**
 
 [1.List of dialog boxes](https://github.com/yvlawy/MoellonToolkit/wiki/List-of-dialog-boxes)
 
