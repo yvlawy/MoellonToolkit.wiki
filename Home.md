@@ -7,3 +7,5 @@ Welcome to the MoellonToolkit wiki!
 3.MVVM Framework
 
 4.Quick Getting Started
+
+5.Text translation
