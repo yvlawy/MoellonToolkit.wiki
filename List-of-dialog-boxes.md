@@ -3,9 +3,8 @@
 
 	commonDlg.ShowError("You're wrong.");
 
-![The Error dialog box](https://github.com/yvlawy/MoellonToolkit/tree/master/Docs/Dialogs/dlgError.jpg "Logo Title Text 1")
+![The Error dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgError.jpg "Logo Title Text 1")
 
-)
 
 ## The Information message box
 
