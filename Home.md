@@ -1,7 +1,7 @@
 Welcome to the MoellonToolkit wiki!
 
--List of dialog boxes
+[1.List of dialog boxes](https://github.com/yvlawy/MoellonToolkit/wiki/List-of-dialog-boxes )
 
--List of components
+2.List of components
 
--MVVM Framework
+3.MVVM Framework
