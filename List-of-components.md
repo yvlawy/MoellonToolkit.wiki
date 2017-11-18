@@ -37,7 +37,7 @@ Declare the tabControl in the View, Add standart tabItem and closeable TabItems 
             <!-- Closeable tabItem-->
             <tc:CloseableTabItem Header="TabItem 3" />
             
-The last action is to add one line of code on the behind class of the view:
+The last action is to add some code into the behind class of the view:
 
         public MainWindow()
         {
@@ -45,4 +45,18 @@ The last action is to add one line of code on the behind class of the view:
 
             // for closing the Closeable tabItems
             this.AddHandler(CloseableTabItem.CloseTabEvent, new RoutedEventHandler(this.CloseTab));
+        }
+
+        /// <summary>
+        /// Close the tabItem, by clic on the X.
+        /// </summary>
+        private void CloseTab(object source, RoutedEventArgs args)
+        {
+            TabItem tabItem = args.Source as TabItem;
+            if (tabItem != null)
+            {
+                TabControl tabControl = tabItem.Parent as TabControl;
+                if (tabControl != null)
+                    tabControl.Items.Remove(tabItem);
+            }
         }
