@@ -30,8 +30,9 @@ The App.xaml is very light:
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:DevApp"
              >
+            ...
 
-App.xaml.cs:
+The App.xaml.cs:
 
         public App()
         {
