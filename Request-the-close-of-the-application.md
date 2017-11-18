@@ -23,14 +23,16 @@ The MainWindow.cs:
         }
         ...
 
+
 The App.xaml is very light:
 
-  <Application x:Class="DevApp.App"
+        <Application x:Class="DevApp.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:DevApp"
              >
             ...
+
 
 The App.xaml.cs:
 
