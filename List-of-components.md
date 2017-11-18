@@ -1,6 +1,6 @@
 ## TabControl with closable TabItem Headers
 
-### Example
+### 1.Description, Example
 MoellonToolKit provides a TabControl with closable TabItem Headers.
 Its possible to use this TabControl with or without standart (unclosable) TabItems.
 	
@@ -18,11 +18,11 @@ Now, the image below shows the third tabItem removed because the user closed it:
 
 For more details, see the application sample named DevApp provided in the solution in the Dev folder.
 
-### How to use it
+### 2.How to use it
 
 First, declare the Library containing the TabControl in the view. On the example below, its a Window, but can be a UserControl. The component is defined in the Library: MoellonToolkit.CommonDlgs.Impl.
  
-<Window x:Class="DevApp.Views.MainWindow"
-        ...
-        xmlns:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
+    <Window x:Class="DevApp.Views.MainWindow"
+          ...
+          xmlns:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
         ...
