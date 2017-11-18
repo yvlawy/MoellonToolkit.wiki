@@ -26,3 +26,23 @@ First, declare the Library containing the TabControl in the view. On the example
           ...
           xmlns:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
         ...
+
+Declare the tabControl in the View, Add standart tabItem and closeable TabItems as you want.
+
+        <tc:CloseableTabControl>
+            <!-- standart tabItem, uncloseable -->
+            <TabItem Header="Dialogs">
+            ....
+
+            <!-- Closeable tabItem-->
+            <tc:CloseableTabItem Header="TabItem 3" />
+            
+The last action is to add one line of code on the behind class of the view:
+
+        public MainWindow()
+        {
+            InitializeComponent();
+
+            // for closing the Closeable tabItems
+            this.AddHandler(CloseableTabItem.CloseTabEvent, new RoutedEventHandler(this.CloseTab));
+        }
