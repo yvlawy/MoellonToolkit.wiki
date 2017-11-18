@@ -10,3 +10,5 @@ The example following implements a tabControl with 3 standart tabItems and 2 clo
 The image below shows one closeable TabItem having the mouse focus: 
 
 ![The Information dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Components/dynamicTabControl-highlight.jpg)
+
+For more details, see the application sample named DevApp provided in the solution in the Dev folder.
