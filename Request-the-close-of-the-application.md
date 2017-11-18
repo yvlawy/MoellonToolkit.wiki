@@ -4,8 +4,9 @@
 The request of the close can come from many sides: 
  - click on the X on the left corner of the main Window,
  - By a ALT+F4 keys, 
- - By clicking on a Quit/Exit menu application,
+ - By clicking on a Quit/Exit menu application.
 
+The MainWindow.cs:
 
     public partial class MainWindow : Window
     {
