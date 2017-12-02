@@ -13,7 +13,8 @@ The component is MVVM compliant.
 
 ### 2.1. In the View
 First, declare the Library containing the dynamic DataGrid in the view. On the example below, its a Window, but can be a UserControl. The component is defined in the Library: MoellonToolkit.CommonDlgs.Impl.
-<Window x:Class="DevApp.Views.MainWindow"
+
+  <Window x:Class="DevApp.Views.MainWindow"
       ...
       moellontk:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
     ...
