@@ -11,7 +11,7 @@ The component is MVVM compliant.
 
 ## 2. How to use it
 
-### 2.1. In the View
+### 2.1. In the Xaml View
 First, declare the Library containing the dynamic DataGrid in the view. On the example below, its a Window, but can be a UserControl. The component is defined in the Library: MoellonToolkit.CommonDlgs.Impl.
 
   <Window x:Class="DevApp.Views.MainWindow"
@@ -19,10 +19,12 @@ First, declare the Library containing the dynamic DataGrid in the view. On the e
       moellontk:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
     ...
 
-todo
+Declare the component.
+
+todo: 
 
 ### 2.2. In the ViewModel
-todo
+
 The component is not so easy to re-use in an application. A better new version of the component is under build to improve it.
 
 
