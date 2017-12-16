@@ -1,9 +1,9 @@
 ## 1. Description
 With this dataGrid, it's possible to add or remove columns dynamically, during the execution.
 
-The screen below show a use of this dataGrid. Buttons offers the possibility to add, remove column and row.
+The screen below show a use of this dataGrid. The component displays only the datagrid. The implementation here provides Buttons to add or remove columns (and rows) during the run of the application that's is not possible withe default WPF DataGrid.
 
-See the DevApp application example witch implements the component.
+See the DevApp application example in the source code, witch implements this example.
 
 The component is MVVM compliant.
 
