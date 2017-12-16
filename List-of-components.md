@@ -7,7 +7,7 @@ More details:
 
 ## 2. Dynamic dataGrid
 
-MoellonToolKit provides a DataGrid which content, columns and rows can be changed dynamically.
+MoellonToolKit provides a dynamic DataGrid, columns and rows can be changed dynamically during the run of the application.
 More détails:
 [Dynamic DataGrid](https://github.com/yvlawy/MoellonToolkit/wiki/Dynamic-DataGrid)
 
