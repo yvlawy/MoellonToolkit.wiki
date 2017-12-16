@@ -3,7 +3,7 @@ With this dataGrid, it's possible to add or remove columns dynamically, during t
 
 The screen below show a use of this dataGrid. Buttons offers the possibility to add, remove column and row.
 
-See the DevApp application example wiich implement the component.
+See the DevApp application example witch implements the component.
 
 The component is MVVM compliant.
 
@@ -11,20 +11,24 @@ The component is MVVM compliant.
 
 ## 2. How to use it
 
-### 2.1. In the Xaml View
-First, declare the Library containing the dynamic DataGrid in the view. On the example below, its a Window, but can be a UserControl. The component is defined in the Library: MoellonToolkit.CommonDlgs.Impl.
+### 2.1. Xaml View: Declare the Library 
+The first step is to declare the library containing the dynamic DataGrid in the view. On the example below, its a Window, but it can be a UserControl. The component is defined in the library: MoellonToolkit.CommonDlgs.Impl.
 
   <Window x:Class="DevApp.Views.MainWindow"
       ...
       moellontk:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
     ...
 
-Declare the component.
+### 2.2. Declare the link View-ViewMolde of the dynamic grid
+Two ways are possible to do that: declare the link in the application resource file , or in each view using the grid.
 
-todo: 
 
-### 2.2. In the ViewModel
+### 2.3. Xaml View: use the dynamic grid
 
-The component is not so easy to re-use in an application. A better new version of the component is under build to improve it.
+todo
+
+### 2.4. ViewModel: use the dynamic grid
+
+todo
 
 
