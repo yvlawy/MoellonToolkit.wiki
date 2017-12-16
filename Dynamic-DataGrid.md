@@ -16,9 +16,7 @@ The first step is to declare the library containing the dynamic DataGrid in the 
 
   <Window x:Class="DevApp.Views.MainWindow"
       ...
-
       moellontk:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
-
       ...
 
 ### 2.2. Declare the link View-ViewModel of the dynamic grid
@@ -26,6 +24,7 @@ Two ways are possible to do that: declare the link in the application resource f
 
 ### 2.2.1. Declare it in the application resource file
 With this method, you have to declare the link only one time in the application for all use of the component.
+
     <DataTemplate DataType="{x:Type tc:DynDataGridVM}">
 	<tc:DynDataGridView />
     </DataTemplate>
