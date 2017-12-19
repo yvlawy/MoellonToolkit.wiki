@@ -83,8 +83,24 @@ The function FillDynDataGrid() fill the dataGrid model with initial data: first 
      GridColumnString gridColString = new GridColumnString(colString.Name);
      _dynDataGrid.AddColumn(gridColString);
 
-todo: create initial rows
+Create initial rows:
+
+       // create cells of the row
+       GridRow gridRow = new GridRow(dynDataGrid);
+
+       //----create data cells
+       IGridCell cell = new GridCellString(columnKey, "keyYes");
+       row.AddCell(cell);
+
+       cell = new GridCellString(columnValue, "Oui");
+       row.AddCell(cell);
+
+       // a checkbox, checked by default
+       cell = new GridCellCheckBox(columnCheck, true);
+       row.AddCell(cell);
 
 ### 2.4. ViewModel: use the dynamic grid
 
+todo: adding, removing col
 
+todo: adding, removing row
