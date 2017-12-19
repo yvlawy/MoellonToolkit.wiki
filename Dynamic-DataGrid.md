@@ -14,9 +14,9 @@ The component is MVVM compliant.
 ### 2.1. Xaml View: Declare the Library 
 The first step is to declare the library containing the dynamic DataGrid in the view. On the example below, its a Window, but it can be a UserControl. The component is defined in the library: MoellonToolkit.CommonDlgs.Impl.
 
-    <Window x:Class="DevApp.Views.MainWindow"
+    <Window ...
         ...
-        moellontk:tc="clr-namespace:MoellonToolkit.CommonDlgs.Impl;assembly=MoellonToolkit.CommonDlgs.Impl"
+        xmlns:mtkc="clr-namespace:MoellonToolkit.CommonDlgs.Impl.Components;assembly=MoellonToolkit.CommonDlgs.Impl"
         ...
 
 ### 2.2. Declare the link View-ViewModel of the dynamic grid
@@ -25,17 +25,24 @@ Two ways are possible to do that: declare the link in the application resource f
 ### 2.2.1. Declare it in the application resource file
 With this method, you have to declare the link only one time in the application for all use of the component.
 
-    <DataTemplate DataType="{x:Type tc:DynDataGridVM}">
-      <tc:DynDataGridView />
+    <DataTemplate DataType="{x:Type mtkc:DynDataGridVM}">
+      <mtkc:DynDataGridView />
     </DataTemplate>
 
 ### 2.2.2. Declare it in each view using the component
 With this method, you must declare the link in each view using the dynamic datagrid.
 
+First step is to declare the library path:
+
+    <UserControl ...
+        xmlns:mtkc="clr-namespace:MoellonToolkit.CommonDlgs.Impl.Components;assembly=MoellonToolkit.CommonDlgs.Impl"
+
+Then declare the link in the resources block of the User control (can be a Window):
+ 
     <!-- declare this for the dynamic dataGrid component -->
     <UserControl.Resources>
-       <DataTemplate DataType="{x:Type tc:DynDataGridVM}">
-          <tc:DynDataGridView />
+       <DataTemplate DataType="{x:Type mtkc:DynDataGridVM}">
+          <mtkc:DynDataGridView />
        </DataTemplate>
     </UserControl.Resources>
 
