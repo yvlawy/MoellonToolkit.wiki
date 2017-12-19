@@ -57,8 +57,7 @@ Then use the component, place it a parent container, for example:
 
      <DockPanel>
         ...
-        <mtkc:DynDataGridView />
-
+        <ContentPresenter Content="{Binding DynDataGridVM}"></ContentPresenter>
 
 ### 2.4. ViewModel: use the dynamic grid
 
