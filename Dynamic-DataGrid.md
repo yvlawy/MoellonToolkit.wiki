@@ -59,8 +59,32 @@ Then use the component, place it a parent container, for example:
         ...
         <ContentPresenter Content="{Binding DynDataGridVM}"></ContentPresenter>
 
-### 2.4. ViewModel: use the dynamic grid
+### 2.4. ViewModel: initialization
 
-todo
+The dynamic dataGrid component need some objects to run: a factory and a model. The library provides default for both of them. 
+
+In your view Model, delcare a factory and a dataGrid Model:
+
+      IDynDataGridFactory _factory;
+
+      IDynDataGrid _dynDataGrid;
+
+In the constructor, create these both objects:
+
+     // use the default factory, to create dataModel and viewModel
+     _factory = new DynDataGridFactory();
+
+     // fill the datagrid model from the application model
+     _dynDataGrid = FillDynDataGrid();
+     DynDataGridVM = new DynDataGridVM(_factory, _dynDataGrid);
+
+The function FillDynDataGrid() fill the dataGrid model with initial data: first columns and then rows.
+
+     GridColumnString gridColString = new GridColumnString(colString.Name);
+     _dynDataGrid.AddColumn(gridColString);
+
+todo: create initial rows
+
+### 2.4. ViewModel: use the dynamic grid
 
 
