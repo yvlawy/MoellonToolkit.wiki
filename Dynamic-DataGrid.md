@@ -48,7 +48,17 @@ Then declare the link in the resources block of the User control (can be a Windo
 
 ### 2.3. Xaml View: use the dynamic grid
 
-todo
+First step, if its not done, is to declare the library path:
+
+    <UserControl ...
+        xmlns:mtkc="clr-namespace:MoellonToolkit.CommonDlgs.Impl.Components;assembly=MoellonToolkit.CommonDlgs.Impl"
+
+Then use the component, place it a parent container, for example:
+
+     <DockPanel>
+        ...
+        <mtkc:DynDataGridView />
+
 
 ### 2.4. ViewModel: use the dynamic grid
 
