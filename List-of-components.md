@@ -16,3 +16,19 @@ More détails:
 The component named ObservableCollectionExt is useful to refresh items when one of them changes by calling the method: RaiseCollectionChanges().
 
 The default ObservableCollection container is refreshed only when an item is added or removed to/from the collection.
+
+    ObservableCollection<MyComponent> CollMyComponent= new ObservableCollection<MyComponent>();
+    ...
+    // the property linked to a XAML component
+    public CollMyComponent { get ; private set; }
+
+    ...
+    private void RefreshContent()
+   {
+       ...
+       // an item content has changed, refresh the UI
+      CollMyComponent.RaiseCollectionChanges();
+      ...
+    }
+
+
