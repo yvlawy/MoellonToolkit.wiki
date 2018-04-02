@@ -24,11 +24,11 @@ The default ObservableCollection container is refreshed only when an item is add
 
     ...
     private void RefreshContent()
-   {
+    {
        ...
        // an item content has changed, refresh the UI
-      CollMyComponent.RaiseCollectionChanges();
-      ...
+       CollMyComponent.RaiseCollectionChanges();
+       ...
     }
 
 
