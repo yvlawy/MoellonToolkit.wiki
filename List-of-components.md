@@ -11,3 +11,8 @@ MoellonToolKit provides a dynamic DataGrid, columns (and rows) can be added or r
 More détails:
 [Dynamic DataGrid](https://github.com/yvlawy/MoellonToolkit/wiki/Dynamic-DataGrid)
 
+## 3. ObservableCollection extension
+
+The component named ObservableCollectionExt is useful to refresh items when one of them changes by calling the method: RaiseCollectionChanges().
+
+The default ObservableCollection container is refreshed only when an item is added or removed to/from the collection.
