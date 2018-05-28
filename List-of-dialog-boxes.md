@@ -110,9 +110,21 @@
 ## The select file  dialog box
 (Use the Windows built-in dialog box.)
 
-	res = commonDlg.ShowDlgSelectFile("C\\", "*.*", "All | *.*", out pathName, out fileName);
+    // * is the current folder, where is executed the application
+    string folderStart="*";
+    string defaultExt="*.*";
+    // text displayed|filter extension, to put mor just concat them
+    string filter="All | *.*";
+
+    res = commonDlg.ShowDlgSelectFile(folderStart, defaultExt, filter, out pathName, out fileName);
     if (res == CommonDlgResult.Ok)
 	{ ... }
+
+see: https://www.c-sharpcorner.com/uploadfile/mahesh/openfiledialog-in-C-Sharp/  to have more details.
+Put two filter, exp:
+   Text Files and All files:
+  "Text files (*.txt)|*.txt|All files (*.*)|*.*"; 
+
 
 ![The select file  dialog box](https://github.com/yvlawy/MoellonToolkit/blob/master/Docs/Dialogs/dlgSelectFile.jpg)
 
