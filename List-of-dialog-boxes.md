@@ -113,7 +113,7 @@
     // * is the current folder, where is executed the application
     string folderStart="*";
     string defaultExt="*.*";
-    // text displayed|filter extension, to put mor just concat them
+    // text displayed|filter extension, to put more just concat them
     string filter="All | *.*";
 
     res = commonDlg.ShowDlgSelectFile(folderStart, defaultExt, filter, out pathName, out fileName);
@@ -121,8 +121,10 @@
 	{ ... }
 
 see: https://www.c-sharpcorner.com/uploadfile/mahesh/openfiledialog-in-C-Sharp/  to have more details.
+
 Put two filter, exp:
-   Text Files and All files:
+Text Files and All files:
+
   "Text files (*.txt)|*.txt|All files (*.*)|*.*"; 
 
 
